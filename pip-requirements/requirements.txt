@@ -1,0 +1,24 @@
+# Modern Django with Python 3.10+ support
+Django>=5.0
+# Legacy CGI support (if still needed for compatibility)
+legacy-cgi>=1.1
+# Database & ORM
+psycopg2-binary>=2.9  # PostgreSQL support (recommended upgrade from SQLite for production)
+# API & Serialization
+djangorestframework>=3.14
+# System monitoring
+psutil>=5.9
+# File handling
+python-magic>=0.4
+# Async support
+celery>=5.3
+redis>=4.5
+# Admin & UI
+django-admin-interface>=0.25
+# Deployment
+gunicorn>=21.0
+# Development
+black>=23.0
+flake8>=6.0
+pytest-django>=4.5
+pytest-cov>=4.0
